@@ -8,7 +8,7 @@ import * as zlib from "node:zlib";
 
 const W = 1024;
 const H = 1024;
-const OUT_DIR = path.join(process.cwd(), "out");
+const OUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? path.join(process.cwd(), "out");
 const OUT_FILE = path.join(OUT_DIR, "entry.png");
 
 type RGB = [number, number, number];
